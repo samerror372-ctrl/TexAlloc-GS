@@ -1,0 +1,26 @@
+{
+  "passed": true,
+  "steps": 1600,
+  "N": 252764,
+  "growth_events": [
+    1000,
+    1500
+  ],
+  "requested_extra_parents": 4606,
+  "executed_extra_parents": 4606,
+  "quota_shortfall": 0,
+  "population_records": 16,
+  "selection_replay_matches": true,
+  "original_parent_lineage_two_or_four_children": true,
+  "dynamic_RGB_window_and_mean_weight_valid": true,
+  "native_optimizer_population_ledger_valid": true,
+  "full_scene_quality_reproduction_claimed": false,
+  "metric_smoke": {
+    "views": 2,
+    "finite": true,
+    "benchmark_result": false
+  },
+  "model_reload_renders_byte_identical": true,
+  "frozen_run_initialization_camera_scoring_LR_and_training_parameters_identical": true,
+  "separate_CUDA_training_trajectory_equality_required": false
+}

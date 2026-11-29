@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "steps": 1600,
+  "N": 252645,
+  "growth_events": [
+    1000,
+    1500
+  ],
+  "requested_extra_parents": 4606,
+  "executed_extra_parents": 4606,
+  "quota_shortfall": 0,
+  "population_records": 16,
+  "selection_replay_matches": true,
+  "original_parent_lineage_two_or_four_children": true,
+  "dynamic_RGB_window_and_mean_weight_valid": true,
+  "native_optimizer_population_ledger_valid": true,
+  "full_scene_quality_reproduction_claimed": false
+}

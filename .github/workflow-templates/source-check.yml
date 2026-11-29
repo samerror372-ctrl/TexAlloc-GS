@@ -1,0 +1,17 @@
+name: Source distribution checks
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  source-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.10'
+      - run: python scripts/audit_release.py
+      - run: python -m unittest discover -s tests -p test_release_tools.py -v
+      - run: find scripts -name '*.sh' -exec bash -n {} \;
+# Hosted runners check source/configuration only. CUDA mechanisms and training
+# are checked locally using the documented NVIDIA GPU smoke command.

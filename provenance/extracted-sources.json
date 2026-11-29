@@ -1,0 +1,179 @@
+{
+  "reference": "Frozen full-method study; active U branch",
+  "files": [
+    {
+      "destination": "scene/__init__.py",
+      "source": "joint-v1-no-direction-20261029/method/source/scene/__init__.py",
+      "sha256": "99138811d0fbb59d29ff9f12c5e37fc449bef41522e74d6cc9c60f7ea8d495c3",
+      "kind": "unchanged"
+    },
+    {
+      "destination": "scene/cameras.py",
+      "source": "joint-v1-no-direction-20261029/method/source/scene/cameras.py",
+      "sha256": "c96012d5bdd95c2466ce7c565a43bfe6919ae58658c98c03e0d6e5f6dfbf5ffe",
+      "kind": "unchanged"
+    },
+    {
+      "destination": "scene/colmap_loader.py",
+      "source": "joint-v1-no-direction-20261029/method/source/scene/colmap_loader.py",
+      "sha256": "6948ce06366e1f727ddffc39a445bf4b6873824f02abc39df63eb0c8f0fb3f36",
+      "kind": "unchanged"
+    },
+    {
+      "destination": "scene/dataset_readers.py",
+      "source": "joint-v1-no-direction-20261029/method/source/scene/dataset_readers.py",
+      "sha256": "2b1ac2957bd5126025243ab13adb199f56870e4cc2e61c60fe9c35424b23f693",
+      "kind": "unchanged"
+    },
+    {
+      "destination": "utils/camera_utils.py",
+      "source": "joint-v1-no-direction-20261029/method/source/utils/camera_utils.py",
+      "sha256": "a450a6bcd3630a183f0a6be1b75a89e91444471b12f460613b8beb23a9c3bcef",
+      "kind": "unchanged"
+    },
+    {
+      "destination": "utils/graphics_utils.py",
+      "source": "joint-v1-no-direction-20261029/method/source/utils/graphics_utils.py",
+      "sha256": "d6e75de8161e98b72c2691e8a944a842e1b6625d2306035d079c868ac632edfc",
+      "kind": "unchanged"
+    },
+    {
+      "destination": "utils/general_utils.py",
+      "source": "joint-v1-no-direction-20261029/method/source/utils/general_utils.py",
+      "sha256": "77c830e4fcb5bf1b59a8e6a25f2b94d218e882397d4ebbf588b34412d1583ce2",
+      "kind": "unchanged"
+    },
+    {
+      "destination": "utils/sh_utils.py",
+      "source": "joint-v1-no-direction-20261029/method/source/utils/sh_utils.py",
+      "sha256": "7d1ff267546390635e6d1f68c4f88c4a8b052482d5c9be1d32f06bc69e9a96e7",
+      "kind": "unchanged"
+    },
+    {
+      "destination": "utils/system_utils.py",
+      "source": "joint-v1-no-direction-20261029/method/source/utils/system_utils.py",
+      "sha256": "be01c02d3118c5d53808bc04efccd00c35a705a43a87c3583ea2f4752bc48553",
+      "kind": "unchanged"
+    },
+    {
+      "destination": "stable_filter_math.py",
+      "source": "joint-v1-no-direction-20261029/method/source/stable_filter_math.py",
+      "sha256": "7c5d1801a594e3f72483fb44167b3315bf4f2f2ea1ccbc67bec00bb474aa8652",
+      "kind": "unchanged"
+    },
+    {
+      "destination": "texalloc/texture.py",
+      "source": "server/studies/counter30k-U-R-local-20261127/src/v1gs/texture.py",
+      "sha256": "7e4c51cb7e30f8876141487bda548621c263415b6b6e9a29813de8c62666e393",
+      "kind": "unchanged"
+    },
+    {
+      "destination": "texalloc/sampler.py",
+      "source": "server/studies/counter30k-U-R-local-20261127/src/v1gs/sampler.py",
+      "sha256": "841bf2d87a0147f452f39f4fa2324d45f1afd9308a028e66b9844732f956c39b",
+      "kind": "unchanged"
+    },
+    {
+      "destination": "utils/image_utils.py",
+      "source": "metric_source/utils/image_utils.py",
+      "sha256": "872a4507773b9378db9e0fefc90104dc474b27551af18ada73f000a7a00a4ba0",
+      "kind": "unchanged"
+    },
+    {
+      "destination": "configs/quotas/bicycle.json",
+      "source": "server/studies/counter30k-U-R-local-20261127/config/extra_quotas/bicycle.json",
+      "sha256": "9ec973d37e23babdcaea805bc75403076de16c965fddac80935891017174698e",
+      "kind": "unchanged"
+    },
+    {
+      "destination": "configs/quotas/bonsai.json",
+      "source": "server/studies/counter30k-U-R-local-20261127/config/extra_quotas/bonsai.json",
+      "sha256": "81b9e7fcb618a787ddc60da317bd0c6dd8db6340cb2c7dd1220afd13c80f64ec",
+      "kind": "unchanged"
+    },
+    {
+      "destination": "configs/quotas/counter.json",
+      "source": "server/studies/counter30k-U-R-local-20261127/config/extra_quotas/counter.json",
+      "sha256": "015028611c4117690155ac3677280f9de9f04c0dc98692c0106278deae6a4024",
+      "kind": "unchanged"
+    },
+    {
+      "destination": "configs/quotas/drjohnson.json",
+      "source": "server/studies/counter30k-U-R-local-20261127/config/extra_quotas/drjohnson.json",
+      "sha256": "7b1c270cd32695255a952609497809f217671d5aa1cc367c7b8ae400692a42fe",
+      "kind": "unchanged"
+    },
+    {
+      "destination": "configs/quotas/flowers.json",
+      "source": "server/studies/counter30k-U-R-local-20261127/config/extra_quotas/flowers.json",
+      "sha256": "3635f7992d00d303caf0ceaf86bde954db455c855cc10c6d787bfebb6d19c28b",
+      "kind": "unchanged"
+    },
+    {
+      "destination": "configs/quotas/garden.json",
+      "source": "server/studies/counter30k-U-R-local-20261127/config/extra_quotas/garden.json",
+      "sha256": "d44e06b1297d68b32129b9d8e5f74bbbc20ea3a23bb84de9466293f95875bd79",
+      "kind": "unchanged"
+    },
+    {
+      "destination": "configs/quotas/kitchen.json",
+      "source": "server/studies/counter30k-U-R-local-20261127/config/extra_quotas/kitchen.json",
+      "sha256": "bb9c1caf0d01257dd2f0491e00087cdd23ca502be22a9bbecbb45e5448cd754f",
+      "kind": "unchanged"
+    },
+    {
+      "destination": "configs/quotas/playroom.json",
+      "source": "server/studies/counter30k-U-R-local-20261127/config/extra_quotas/playroom.json",
+      "sha256": "4555e0814b34abd9bc501c7496024286107a2391570ba4811b026c7fdee72add",
+      "kind": "unchanged"
+    },
+    {
+      "destination": "configs/quotas/room.json",
+      "source": "server/studies/counter30k-U-R-local-20261127/config/extra_quotas/room.json",
+      "sha256": "86b118e437906cc101918d3e2196f9753f5e9cda328b6e76062386d3aea6e1c5",
+      "kind": "unchanged"
+    },
+    {
+      "destination": "configs/quotas/stump.json",
+      "source": "server/studies/counter30k-U-R-local-20261127/config/extra_quotas/stump.json",
+      "sha256": "f8c5d3146bdbf5d95cbec1b2fd777348a1bb12c97ee11e0441ca39708fdf3301",
+      "kind": "unchanged"
+    },
+    {
+      "destination": "configs/quotas/train.json",
+      "source": "server/studies/counter30k-U-R-local-20261127/config/extra_quotas/train.json",
+      "sha256": "3ba4eb54f8050cdd2926bc6d3c39ae9607f2ddee1d796ff37730e77de359c035",
+      "kind": "unchanged"
+    },
+    {
+      "destination": "configs/quotas/treehill.json",
+      "source": "server/studies/counter30k-U-R-local-20261127/config/extra_quotas/treehill.json",
+      "sha256": "7dd6a785d97eefe43ca05c51054dfaa96c294c9fe8b6e787e08899450ee37c77",
+      "kind": "unchanged"
+    },
+    {
+      "destination": "configs/quotas/truck.json",
+      "source": "server/studies/counter30k-U-R-local-20261127/config/extra_quotas/truck.json",
+      "sha256": "6c5aa765112bc21ba606473b256a9e47a2faad17437b5cbaebf3758a09a22ffc",
+      "kind": "unchanged"
+    },
+    {
+      "destination": "third_party/licenses/3DGS-LICENSE.md",
+      "source": "joint-v1-no-direction-20261029/method/source/LICENSE_ORIGINAL.md",
+      "sha256": "737b059fab57b1984ab44903bd993d75f69aa13207647ae583b03c764f8c78ce",
+      "kind": "unchanged"
+    },
+    {
+      "destination": "third_party/licenses/SAD-GS-LICENSE",
+      "source": "joint-v1-no-direction-20261029/method/source/LICENSE",
+      "sha256": "5d528815dfd3a9fc1825390dabe7e3fa202548a8900fa1a58aa4800cd6a51dfa",
+      "kind": "unchanged"
+    },
+    {
+      "destination": "third_party/licenses/FastGS-LICENSE",
+      "source": "server_runtime/fastgs_source/LICENSE",
+      "sha256": "5d528815dfd3a9fc1825390dabe7e3fa202548a8900fa1a58aa4800cd6a51dfa",
+      "kind": "unchanged"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+name: texalloc-gs
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pytorch=2.1.2
+  - torchvision=0.16.2
+  - pytorch-cuda=11.8
+  - numpy<2
+  - pillow
+  - pip
+  - ninja
+  - pip:
+      - plyfile
+      - tqdm
+      - matplotlib

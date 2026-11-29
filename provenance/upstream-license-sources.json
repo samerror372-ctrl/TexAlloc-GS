@@ -1,0 +1,30 @@
+{
+  "verified_date": "2026-11-29",
+  "files": [
+    {
+      "path": "third_party/licenses/LPIPS-PyTorch-LICENSE",
+      "url": "https://raw.githubusercontent.com/S-aiueo32/lpips-pytorch/master/LICENSE",
+      "sha256": "d2a45cce6c924be3d58df21c2b192228069f28f1b2133221828171116cba695c"
+    },
+    {
+      "path": "third_party/licenses/PerceptualSimilarity-LICENSE",
+      "url": "https://raw.githubusercontent.com/richzhang/PerceptualSimilarity/master/LICENSE",
+      "sha256": "59d091d66b48f09a8a5107216f2007d9e775ffb4cc467a25733ec25f7c5c8fa1"
+    },
+    {
+      "path": "third_party/licenses/Taming-3DGS-LICENSE",
+      "url": "https://raw.githubusercontent.com/humansensinglab/taming-3dgs/main/LICENSE.md",
+      "sha256": "442998f3b0e47feb4e4e5257b2b4ebe5972d85d3eb787be8c2ef1c4478eb716d"
+    },
+    {
+      "path": "third_party/licenses/Taming-3DGS-LICENSE-ORIGINAL",
+      "url": "https://raw.githubusercontent.com/humansensinglab/taming-3dgs/main/LICENSE_ORIGINAL.md",
+      "sha256": "737b059fab57b1984ab44903bd993d75f69aa13207647ae583b03c764f8c78ce"
+    },
+    {
+      "path": "third_party/licenses/Speedy-Splat-LICENSE",
+      "url": "https://raw.githubusercontent.com/j-alex-hanson/speedy-splat/speedy-splat/LICENSE.md",
+      "sha256": "cd5c95b3cfff3acc1bd412420c770f88809331c3db6872df11a970147aa8e81f"
+    }
+  ]
+}

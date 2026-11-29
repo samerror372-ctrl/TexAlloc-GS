@@ -1,0 +1,59 @@
+{
+  "passed": true,
+  "date": "2026-11-29",
+  "scope": "Clean source ZIP rebuild and short dataset-backed execution; not a full benchmark",
+  "tested_source_archive_sha256": "3e6e4f1d5805d1ca16eb17051e3f7874db6f39eae011490907b0ef8424153adc",
+  "native_extensions_rebuilt_from_bundled_sources": [
+    "diff-gaussian-rasterization-v1",
+    "simple-knn",
+    "fused-ssim"
+  ],
+  "runtime": {
+    "python": "3.10.20",
+    "torch": "2.1.2+cu118",
+    "cuda": "11.8",
+    "gpu": "NVIDIA GeForce RTX 4080"
+  },
+  "module_isolation": {
+    "passed": true,
+    "project_modules": 40,
+    "native_modules": 5
+  },
+  "gpu_mechanism_tests": {
+    "passed": 7,
+    "failed": 0
+  },
+  "release_tool_tests": {
+    "passed": 4,
+    "failed": 0
+  },
+  "scientific_source": {
+    "files_checked": 1413,
+    "changed_files": []
+  },
+  "fresh_cache_counter_smoke": {
+    "passed": true,
+    "steps": 1600,
+    "N": 252504,
+    "growth_events": [
+      1000,
+      1500
+    ],
+    "requested_extra_parents": 4606,
+    "executed_extra_parents": 4606,
+    "quota_shortfall": 0,
+    "population_records": 16,
+    "selection_replay_matches": true,
+    "original_parent_lineage_two_or_four_children": true,
+    "dynamic_RGB_window_and_mean_weight_valid": true,
+    "native_optimizer_population_ledger_valid": true,
+    "full_scene_quality_reproduction_claimed": false,
+    "metric_smoke": {
+      "views": 2,
+      "finite": true,
+      "benchmark_result": false
+    },
+    "model_reload_renders_byte_identical": true
+  },
+  "full_30000_step_benchmark_claimed": false
+}

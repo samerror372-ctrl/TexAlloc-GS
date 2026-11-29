@@ -1,0 +1,9 @@
+# Template only. Supply actual authors before renaming to CITATION.cff.
+# Do not invent a venue, DOI, author list or paper URL.
+cff-version: 1.2.0
+message: "Please cite the TexAlloc-GS manuscript when using this implementation."
+type: software
+title: "TexAlloc-GS: Joint Texture Analysis for Allocating Additional Gaussian Subdivisions"
+authors:
+  - family-names: "<CONFIRMED_FAMILY_NAME>"
+    given-names: "<CONFIRMED_GIVEN_NAMES>"

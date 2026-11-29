@@ -1,0 +1,62 @@
+{
+  "training": {
+    "iterations": 30000,
+    "opacity_lr": 0.05,
+    "scaling_lr": 0.01,
+    "rotation_lr": 0.002,
+    "position_lr_init": 0.00016,
+    "position_lr_final": 1.6e-06,
+    "position_lr_delay_mult": 0.01,
+    "position_lr_max_steps": 30000,
+    "percent_dense": 0.001,
+    "opacity_reset_interval": 3000,
+    "opacity_reset_decay": 0.1,
+    "grad_abs_thresh": 0.0002,
+    "grad_thresh": 0.0002,
+    "dense": 0.001,
+    "mult": 0.5,
+    "lowfeature_lr": 0.0025,
+    "highfeature_lr": 0.005,
+    "scale_rotation_scheduler": true,
+    "adam_eps_order": 10,
+    "batch_size": 2
+  },
+  "schedule": {
+    "growth_from": 500,
+    "growth_until": 15000,
+    "interval": 500,
+    "late_prune_steps": [
+      18000,
+      21000,
+      24000,
+      27000
+    ],
+    "clean_window": 100,
+    "weight_interval": 10
+  },
+  "texture": {
+    "tau": 0.02,
+    "epsilon": 1e-06,
+    "noise_floor": 0.001,
+    "reliable_amplitude": 0.004,
+    "minimum_reliability": 0.5,
+    "opacity_threshold": 0.2,
+    "transmittance_threshold": 0.2,
+    "under_strength_floor": 0.02,
+    "directional_anisotropy": 0.2,
+    "axis_margin": 0.1,
+    "misalignment_spectrum_tolerance": 0.05,
+    "misalignment_anisotropy": 0.3,
+    "misalignment_sin2": 0.25,
+    "axis_fraction": 0.5
+  },
+  "rgb_weight": {
+    "tau": 0.02,
+    "noise_floor": 0.001,
+    "reliable_amplitude": 0.004,
+    "colour_centre": 0.02,
+    "colour_half_width": 0.005,
+    "keep_reduction": 0.1,
+    "colour_boost": 1.0
+  }
+}

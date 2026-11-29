@@ -1,0 +1,11 @@
+# Versions observed in the validated Linux/WSL2 Python 3.10 environment.
+# First install torch==2.1.2+cu118 and torchvision==0.16.2+cu118 from the
+# official cu118 wheel index; then install this file.
+numpy==1.26.4
+Pillow==12.2.0
+plyfile==1.0.3
+tqdm==4.66.4
+matplotlib==3.8.4
+ninja==1.11.1.1
+setuptools==79.0.1
+wheel==0.43.0

@@ -1,0 +1,34 @@
+{
+  "passed": true,
+  "checks": {
+    "deficit_axis_geometry_and_topK_AST_identical": true,
+    "native_admission_clone_growth_and_late_pruning_AST_identical": true,
+    "RGB_weights_losses_and_image_gradients_exact": true,
+    "full_30000_step_intervention_and_growth_schedule_exact": true,
+    "SfM_bbox_initialization_and_full_LR_schedule_exact": true,
+    "Adam_AMSGrad_sparse_SH_append_prune_and_opacity_reset_exact": true,
+    "late_prune_removes_identical_parameters_and_moments": true,
+    "rebuilt_rasterizer_forward_backward_metadata_and_replay_match": true
+  },
+  "numerical_differences": {
+    "render_RGB_max_abs_difference": 0.0,
+    "replay_max_abs_difference": 9.5367431640625e-07,
+    "gradient_max_abs_differences": {
+      "means3D": 0.0,
+      "dc": 0.0,
+      "shs": 0.0,
+      "opacities": 0.0,
+      "scales": 0.0,
+      "rotations": 0.0,
+      "means2D": 0.0
+    }
+  },
+  "scope": "Same-input formula/optimizer/backend migration checks plus full schedule; not a full30k quality reproduction",
+  "source_hashes": {
+    "server/studies/counter30k-U-R-local-20261127/tools/directional_moment.py": "d206f48e167d8717bade12ee3bf8744a356741a194fec2a6e31c67ae05b623af",
+    "server/studies/counter30k-U-R-local-20261127/tools/entropy_split.py": "c8c0afa44e3b84660220bdd2473a7f4b2490398ceadd6ddaa8874100fae5c1c4",
+    "server/studies/counter30k-U-R-local-20261127/src/v1gs/diagnostics.py": "90eada30c35bdfbed75cb1cf8631f1b046ceec58eb3cbb67c19e84d3a2092a65",
+    "server/studies/counter30k-U-R-local-20261127/src/v1gs/schedule.py": "1054e7f6a703d86e468fa4d8fd0fef5d95c1b1c9ebc4d8542626174fe0b31faf",
+    "joint-v1-no-direction-20261029/method/source/scene/gaussian_model.py": "54e54626bf1086c4f9ab8a4a6a79cfaa925e30edd5745b867cc338aa338fd6dd"
+  }
+}

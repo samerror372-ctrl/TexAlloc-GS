@@ -1,0 +1,12 @@
+{
+  "project": "TexAlloc-GS",
+  "title": "TexAlloc-GS: Joint Texture Analysis for Allocating Additional Gaussian Subdivisions",
+  "snapshot": "release-candidate-20261129",
+  "publication_status": "research manuscript",
+  "authors": [],
+  "repository_url": "https://github.com/samerror372-ctrl/TexAlloc-GS",
+  "paper_url": null,
+  "doi": null,
+  "license_scope": "Original and component-specific terms retained; no blanket MIT relicensing",
+  "published": false
+}
